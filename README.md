@@ -1,10 +1,10 @@
 
-<h1 align="center">aminbiograph | Repository No. 08</h1>
+<h1 align="center">aminbiograph | Repository No. 08</h1> 
 <p align="center">PDF Design to Code</p>
 
 ---
 
-# Legal Solutions – Legal Services Website 
+# Legal Solutions - Legal Services Website 
 
 ---
 
